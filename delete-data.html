@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloosFlow – Delete your data | فلوس فلو – مسح بياناتك</title>
+<style>
+  :root { --bg:#ffffff; --text:#111418; --muted:#5e6670; --line:#e3e6ea; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#171a20; --text:#f2f4f7; --muted:#9aa3ae; --line:#2a2f37; --accent:#6e9bf2; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Naskh Arabic", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 18px 48px; }
+  h1 { font-size:26px; margin:0 0 4px; } h2 { font-size:19px; margin:28px 0 8px; }
+  p, li { color:var(--text); } .muted { color:var(--muted); font-size:14px; }
+  section { border-top:1px solid var(--line); padding-top:8px; margin-top:28px; }
+  a { color:var(--accent); } table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:start; vertical-align:top; }
+  .ltr { direction:ltr; text-align:left; }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="#ar">العربية</a> · <a href="#en">English</a></p>
+
+<section id="ar" dir="rtl">
+<h1>مسح بياناتك – FloosFlow (فلوس فلو)</h1>
+<p class="muted">آخر تحديث: 23 ديسمبر 2026 · المطوّر: Moataz Wagih</p>
+<p>FloosFlow معندوش سيرفر ولا حسابات عندنا، فبياناتك مش محفوظة عندنا أصلًا. هي على موبايلك، وفي الباك أب بتاعك على Google Drive لو شغّلته. تقدر تمسحها كلها بنفسك:</p>
+
+<h2>1. البيانات اللي على موبايلك</h2>
+<p>من الأبلكيشن: <b>الإعدادات › الخصوصية والباك أب › الحساب والباك أب › امسح كل البيانات من الموبايل</b>. ده بيمسح:</p>
+<ul>
+  <li>كل المعاملات والرسايل المحفوظة معاها، والرسايل اللي مستنية ردّك أو اتشالت لوحدها، والأشكال اللي علّمتها للأبلكيشن</li>
+  <li>الالتزامات والديون والأهداف والميزانيات والتصنيفات بتاعتك، والفواتير والبنود المحفوظة، والصور واللوجوهات</li>
+  <li>اسمك وإعداداتك، وتسجيل الدخول بجوجل على الموبايل ده، والبن أو الباسورد المحفوظ للباك أب</li>
+  <li>معرّف Firebase بتاع الجهاز ده وإحصائيات الاستخدام المرتبطة بيه، وتقارير الأعطال اللي لسه ما اتبعتتش</li>
+</ul>
+<p>بيفضل على الموبايل بس: موافقتك على الشروط، إجاباتك في صفحة الأذونات، اللغة، مفاتيح الخصوصية، وحالة اشتراكك (تجربة أو مجاني أو Pro). وتقدر بدل كده تمسح المعاملات بس من <b>امسح المعاملات</b> في نفس الصفحة.</p>
+<p><b>مسح الأبلكيشن</b> من الموبايل بيمسح كل بياناته اللي على الموبايل، من غير استثناء.</p>
+
+<h2>2. الباك أب على Google Drive</h2>
+<p>الباك أب متشفّر ومحفوظ في فولدر مخفي في Google Drive بتاعك إنت. مسح البيانات من الموبايل <b>مش</b> بيمسحه. علشان تمسحه:</p>
+<ul>
+  <li>من الأبلكيشن وإنت داخل بجوجل: <b>الإعدادات › الخصوصية والباك أب › الحساب والباك أب › امسح الباك أب من درايف</b>. ده كمان بيقفل الباك أب الأوتوماتيك.</li>
+  <li>أو من غير الأبلكيشن: افتح <a href="https://drive.google.com/drive/settings">drive.google.com › الإعدادات › إدارة التطبيقات</a>، اختار FloosFlow › خيارات › <b>حذف بيانات التطبيق المخفية</b>.</li>
+  <li>وعلشان تشيل إذن الأبلكيشن على حسابك: <a href="https://myaccount.google.com/connections">حساب جوجل › الاتصالات بتطبيقات وخدمات تابعة لجهات خارجية</a>.</li>
+</ul>
+
+<h2>3. تقارير الأعطال وإحصائيات الاستخدام</h2>
+<p>مفيهاش رسايل ولا مبالغ ولا أسامي. تقارير الأعطال (Firebase Crashlytics) بتتمسح لوحدها بعد 90 يوم، وإحصائيات الاستخدام (Google Analytics for Firebase) بعد شهرين. تقدر تقفلهم من <b>الإعدادات › الخصوصية والباك أب</b>، و«امسح كل البيانات من الموبايل» بيمسح معرّف الجهاز وإحصائياته على طول.</p>
+
+<h2>4. الاشتراك</h2>
+<p>اشتراك Pro بيتدار من جوجل بلاي. مسح البيانات أو الأبلكيشن مش بيلغي الاشتراك: الغيه من <a href="https://play.google.com/store/account/subscriptions">اشتراكات جوجل بلاي</a>.</p>
+
+<h2>تواصل معانا</h2>
+<p>لأي سؤال أو طلب: <a href="mailto:Moataz.wagih@gmail.com">Moataz.wagih@gmail.com</a>. ومعندناش أي بيانات عنك نقدر نمسحها من عندنا، غير اللي فوق. التفاصيل في <a href="privacy.html#ar">سياسة الخصوصية</a>.</p>
+</section>
+
+<section id="en" dir="ltr" class="ltr">
+<h1>Delete your data – FloosFlow</h1>
+<p class="muted">Last updated: 23 December 2026 · Developer: Moataz Wagih</p>
+<p>FloosFlow has no server and no accounts of ours, so we don't hold your data. It is on your phone, and in your own Google Drive backup if you turned it on. You can delete all of it yourself:</p>
+
+<h2>1. Data on your phone</h2>
+<p>In the app: <b>Settings › Privacy and backup › Account and backup › Delete all data on this phone</b>. This deletes:</p>
+<ul>
+  <li>All transactions and the messages saved with them, messages waiting for your answer or removed automatically, and message shapes you taught the app</li>
+  <li>Your commitments, debts, goals, budgets and own categories, saved receipts and items, pictures and logos</li>
+  <li>Your name and settings, Google sign-in on this phone, and the saved backup PIN or password</li>
+  <li>This install's Firebase identifier and the usage stats linked to it, and crash reports not yet sent</li>
+</ul>
+<p>Kept on the phone only: that you accepted the terms, your answers on the permissions page, the language, the privacy switches, and your plan state (trial, Free or Pro). To delete only transactions, use <b>Delete transactions</b> on the same page.</p>
+<p><b>Uninstalling</b> the app deletes all of its data on the phone, with no exceptions.</p>
+
+<h2>2. Your Google Drive backup</h2>
+<p>The backup is encrypted and kept in a hidden folder in your own Google Drive. Deleting the data on the phone does <b>not</b> delete it. To delete it:</p>
+<ul>
+  <li>In the app, signed in with Google: <b>Settings › Privacy and backup › Account and backup › Delete the backup from Drive</b>. This also turns automatic backup off.</li>
+  <li>Or without the app: open <a href="https://drive.google.com/drive/settings">drive.google.com › Settings › Manage apps</a>, choose FloosFlow › Options › <b>Delete hidden app data</b>.</li>
+  <li>To remove the app's access to your account: <a href="https://myaccount.google.com/connections">Google Account › Third-party apps &amp; services</a>.</li>
+</ul>
+
+<h2>3. Crash reports and usage stats</h2>
+<p>They contain no messages, amounts or names. Crash reports (Firebase Crashlytics) are deleted automatically after 90 days, usage stats (Google Analytics for Firebase) after 2 months. You can turn both off in <b>Settings › Privacy and backup</b>, and "Delete all data on this phone" deletes this install's identifier and its stats at once.</p>
+
+<h2>4. Subscription</h2>
+<p>FloosFlow Pro is managed by Google Play. Deleting data or the app does not cancel it: cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:Moataz.wagih@gmail.com">Moataz.wagih@gmail.com</a>. Apart from the above, we hold no data about you that we could delete. Details in the <a href="privacy.html#en">Privacy Policy</a>.</p>
+</section>
+
+</main>
+</body>
+</html>
