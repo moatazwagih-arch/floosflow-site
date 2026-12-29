@@ -13,6 +13,7 @@
   .muted { color:var(--muted); font-size:14px; }
   section + section { border-top:1px solid var(--line); padding-top:24px; margin-top:32px; }
   a { color:var(--accent); overflow-wrap:anywhere; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:13px; line-height:1.5; border:1px solid var(--line); border-radius:12px; padding:14px; margin:12px 0; }
 </style>
 </head>
 <body>
@@ -24,6 +25,30 @@
 <h2>قراية الفواتير</h2>
 <p>شكرًا لكل اللي شاركوا فواتيرهم. نموذج الفواتير بتاعنا اتدرّب على مجموعة <a href="https://huggingface.co/datasets/abdoelsayed/CORU"><bdi>ReceiptSense (CORU)</bdi></a>، عمل <bdi>Abdelrahman Abdallah et al.</bdi> (<a href="https://arxiv.org/abs/2406.04493"><bdi>arXiv:2406.04493</bdi></a>)، برخصة <a href="https://creativecommons.org/licenses/by/4.0/"><bdi>CC BY 4.0</bdi></a>. غيّرنا في شكل البيانات عشان التدريب، وأخدنا منها أسامي محلات لقايمة أنواع المحلات. البيانات متقدمة زي ما هي من غير أي ضمان، وأصحابها مالهمش علاقة بالأبلكيشن.</p>
 <p>موديلات قراية الصورة: <a href="https://github.com/PaddlePaddle/PaddleOCR"><bdi>PaddleOCR</bdi></a>، برخصة <a href="https://www.apache.org/licenses/LICENSE-2.0"><bdi>Apache 2.0</bdi></a>. حوّلنا شكلها وصغّرنا حجمها. وبتشتغل بـ<a href="https://github.com/microsoft/onnxruntime"><bdi>ONNX Runtime</bdi></a>، برخصة <a href="https://github.com/microsoft/onnxruntime/blob/main/LICENSE"><bdi>MIT</bdi></a>.</p>
+<h2><bdi>ONNX Runtime 1.21.1</bdi></h2>
+<p>بيشغّل الموديلات على الموبايل نفسه، من <bdi>Microsoft</bdi>. ده نص رخصته بالإنجليزي زي ما هو:</p>
+<pre lang="en" dir="ltr">MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+<p>وجواه أجزاء من شركات ومطوّرين تانيين: <a href="onnxruntime-1.21.1-notices.txt">إشعارات ورخص الأجزاء دي كاملة</a> (بالإنجليزي).</p>
 <h2>أنواع المحلات</h2>
 <p>من <a href="https://overturemaps.org"><bdi>Overture Maps Foundation</bdi></a>، برخصة <a href="https://cdla.dev/permissive-2-0/"><bdi>CDLA-Permissive 2.0</bdi></a>، ومعاها أسامي من <bdi>ReceiptSense</bdi>.</p>
 <h2>الشكل</h2>
@@ -36,6 +61,30 @@
 <h2>Reading receipts</h2>
 <p>Thank you to everyone who shared their receipts. Our receipt model was trained on the <a href="https://huggingface.co/datasets/abdoelsayed/CORU">ReceiptSense dataset (CORU)</a> by Abdelrahman Abdallah et al. (<a href="https://arxiv.org/abs/2406.04493">arXiv:2406.04493</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We adapted the data for training and took shop names from it for our list of kinds of shops. The data comes as it is, without any warranty, and its authors have no connection with the app.</p>
 <p>Models that read the picture: <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a>, <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>; we converted them and made them smaller. They run with <a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a>, <a href="https://github.com/microsoft/onnxruntime/blob/main/LICENSE">MIT</a>.</p>
+<h2>ONNX Runtime 1.21.1</h2>
+<p>Runs the models on the phone itself, by Microsoft. Its license:</p>
+<pre>MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre>
+<p>It includes parts made by others: <a href="onnxruntime-1.21.1-notices.txt">the full third-party notices and licenses</a>.</p>
 <h2>Kinds of shops</h2>
 <p>From the <a href="https://overturemaps.org">Overture Maps Foundation</a>, <a href="https://cdla.dev/permissive-2-0/">CDLA-Permissive 2.0</a>, with names from ReceiptSense.</p>
 <h2>Look</h2>
